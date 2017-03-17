@@ -1,4 +1,4 @@
-# Title of the game: Battle Ships
+# Title of the game: Battle Ships (Team 2)
 * Ba Tri Huynh 100642651
 * Nam Hung Nguyen 100984311
 * Hoang Viet Nguyen 101272826
