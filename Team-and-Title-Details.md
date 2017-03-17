@@ -1,7 +1,7 @@
 # Title of the game: Battle Ships
-* Ba Tri Huynh
-* Nam Hung Nguyen
-* Hoang Viet Nguyen
-* Manh Cuong Le
+* Ba Tri Huynh 100642651
+* Nam Hung Nguyen 100984311
+* Hoang Viet Nguyen 101272826
+* Manh Cuong Le 100036869
 * Phong Hiep Trinh 101618268
 
