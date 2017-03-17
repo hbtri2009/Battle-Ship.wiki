@@ -5,5 +5,7 @@ Player 1 starts by guessing coordinates of Player 2’s ship (i.e. B5). If there
 
 Next turn player 2 guesses and repeat the steps on whether it is a hit or a miss.
 
+When a ship has been fully destroyed then the player must announce "Battleship Destroyed!" to the other player.
+
 Repeat until the first player to guess all of the opposing player’s ships wins.
 
