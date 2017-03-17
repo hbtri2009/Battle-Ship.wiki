@@ -1,11 +1,6 @@
 # Rules of Battleships
-Each player begins by putting their ships into their own grids.
+Each player begins by putting their ships into their own grids or have it automatically placed for you by the game.
 
-Player 1 starts by guessing coordinates of Player 2’s ship (i.e. B5). If there is a ship part on that coordinate then Player 2 must say “Hit!” and place a peg to note that ship has taken damage. If there is no ship then player 2 must call “Miss!” and player 1 can place a peg on their board to denote that they have guessed that coordinate already.
+Player 1 (randomly chosen) starts by guessing coordinates of Player 2’s ship (i.e. B5). If there is a ship part on those coordinate then the game will display hit and show a red x on those coordinates to display a hit but a miss will display a white x on those coordinates. When a ship has been fully destroyed then the game will display "Battleship Destroyed!"
 
-Next turn player 2 guesses and repeat the steps on whether it is a hit or a miss.
-
-When a ship has been fully destroyed then the player must announce "Battleship Destroyed!" to the other player.
-
-Repeat until the first player to guess all of the opposing player’s ships wins.
-
+Each player takes turns until until the first player to destroy all of the opposing player’s ships wins.
