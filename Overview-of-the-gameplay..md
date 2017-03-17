@@ -1,0 +1,1 @@
+This game design document describe a sea battle for 2 players by guessing their opponent’s fleet position and shoot it by marking on the map. The winner is the one who destroys all enemy’s fleet.
