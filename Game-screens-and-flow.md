@@ -5,4 +5,3 @@
 ![![](http://i.imgur.com/NSYdtuH.jpg)
 ![![](http://i.imgur.com/ZXo2bJi.jpg)
 ![![](http://i.imgur.com/TCQTvvY.jpg)
-.
