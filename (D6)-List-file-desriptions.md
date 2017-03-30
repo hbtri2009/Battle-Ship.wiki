@@ -45,8 +45,12 @@
 **SeaGrid:** The SeaGrid is the grid upon which the ships are deployed.
 
 **SeaGridAdapter:** The SeaGridAdapter allows for the change in a sea grid view. Whenever a ship is presented it changes the view into a sea tile instead of a ship tile.
+
 **Ship:** A Ship has all the details about itself. For example the shipname, size, number of hits taken and the location. Its able to add tiles, remove, hits taken and if its deployed and destroyed.
+
 **ShipName:** The names of all of the ships in the game.
+
 **Tile:** Tile knows its location on the grid, if it is a ship and if it has been shot before
+
 **TileView:** The values that are visable for a given tile.
 
