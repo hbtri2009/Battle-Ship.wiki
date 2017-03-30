@@ -1,4 +1,4 @@
-## Naming Conventions
+# Naming Conventions
 * You do not have to change the names of objects that were created by using the Visual Studio designer tools to make them fit other guidelines.
 # Layout Conventions
 * Use the default Code Editor settings (smart indenting, four-character indents, tabs saved as spaces). For more information, see Options, Text Editor, C#, Formatting.
@@ -50,3 +50,5 @@
 * Align query clauses under the from clause, as shown in the previous examples.
 * Use where clauses before other query clauses to ensure that later query clauses operate on the reduced, filtered set of data.
 * Use multiple from clauses instead of a join clause to access inner collections. For example, a collection of Student objects might each contain a collection of test scores. When the following query is executed, it returns each score that is over 90, along with the last name of the student who received the score.
+
+refer from https://msdn.microsoft.com/en-us/library/ff926074.aspx
