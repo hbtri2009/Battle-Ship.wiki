@@ -5,6 +5,7 @@
 * interface when choosing ship position is incorrect
 * play button disappear when click on the top left position of the board
 * user do not know which ships they attack
+* explosion action is incorrect (according to the explosion.png)
 
 # Works as intended
 * Error when trying to choose spot already chosen
