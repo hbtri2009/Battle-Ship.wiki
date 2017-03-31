@@ -8,4 +8,3 @@
 # Works as intended
 * Error when trying to choose spot already chosen
 * You lose page when losing
-.
