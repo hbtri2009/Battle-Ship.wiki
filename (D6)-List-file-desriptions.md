@@ -1,5 +1,5 @@
 
-**DeploymentController:** The DeploymentController controls the players actions during the deployment phase.
+**DeploymentController:** The DeploymentController controls actions of players during the deployment phase.
 
 **DiscoveryController:** The battle phase is handled by the DiscoveryController.
 
