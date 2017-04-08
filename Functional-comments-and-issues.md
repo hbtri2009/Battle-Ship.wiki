@@ -1,5 +1,5 @@
 # Bugs and errors with current vb.net version of battleships
-* Ships are not placed on mouse cursor
+* Ships are not placed on mouse cursor (3 tiles lower)
 * siren.wav file not found
 * rotate ship is not functional (both buttons)
 * interface when choosing ship position is incorrect
