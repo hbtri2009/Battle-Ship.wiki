@@ -4,6 +4,7 @@
 * rotate ship is not functional (both buttons)
 * interface when choosing ship position is incorrect
 * explosion action is incorrect (according to the explosion.png)
+* high scores not saved
 
 # Works as intended
 * Error when trying to choose spot already chosen
