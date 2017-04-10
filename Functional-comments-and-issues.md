@@ -5,7 +5,7 @@
 * interface when choosing ship position is incorrect
 * explosion action is incorrect (according to the explosion.png)
 * <s>high scores not saved upon exit</s> Testing
-* high scores only take 2/3 letters
+* <s>high scores only take 2/3 letters</s> Testing
 * end game lag
 
 # Works as intended
