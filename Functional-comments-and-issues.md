@@ -6,6 +6,8 @@
 * <s>explosion action is incorrect (according to the explosion.png)</s> Testing
 * <s>high scores not saved upon exit</s> Testing
 * <s>high scores only take 2/3 letters</s> Testing
+* AI difficulty cannot be changed from Hard and is default to hard
+* Easy AI difficulty class is missing
 * end game lag
 
 # Works as intended
