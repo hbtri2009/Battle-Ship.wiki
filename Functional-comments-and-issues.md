@@ -8,9 +8,14 @@
 * <s>high scores only take 2/3 letters</s> Testing
 * <s>AI difficulty cannot be changed from Hard and is default to hard</s> Testing
 * <s>Easy AI difficulty class is missing</s> Testing
+* <s>Shoot in the same place still count</s> Testing
+* <s> There is only hard game and can not change to easy or medium </s> Testing
+* <s> Explosion action is incorrect </s> Testing
 * end game lag
 
 # Works as intended
 * Error when trying to choose spot already chosen
 * You lose page when losing
 * winner page
+* High Score saved in the high score list
+* Appear the ship picture when it is destroyed
