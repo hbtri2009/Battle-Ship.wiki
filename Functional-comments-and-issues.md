@@ -5,7 +5,6 @@
 * siren.wav file not found
 * <s>shoot in same place still count</s> Testing
 * <s>rotate ship is not functional (both buttons)</s> Testing
-* interface when choosing ship position is incorrect **(???)**
 * <s>explosion action is incorrect (according to the explosion.png)</s> Testing
 * <s>high scores not saved upon exit</s> Testing
 * <s>high scores only take 2/3 letters</s> Testing
