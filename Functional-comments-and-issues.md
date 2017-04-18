@@ -1,15 +1,15 @@
 # Bugs and errors with current vb.net version of battleships
-* <s>Ships are not placed on mouse cursor (3 tiles lower)</s> Testing
+* <s>Ships are not placed on mouse cursor (3 tiles lower)</s> Tested
 * When player click quit, it should appear message "are u want to quit: yes or no" instead of quit straight away
 * Add word press ESC to quit or pause, player will not know how to pause or quit instead of quitting the program.
 * siren.wav file not found
-* <s>rotate ship is not functional (both buttons)</s> Testing
-* <s>explosion action is incorrect (according to the explosion.png)</s> Testing
-* <s>high scores not saved upon exit</s> Testing
-* <s>high scores only take 2/3 letters</s> Testing
-* <s>AI difficulty cannot be changed from Hard and is default to hard</s> Testing
-* <s>Easy AI difficulty class is missing</s> Testing
-* <s>Shoot in the same place still count</s> Testing
+* <s>rotate ship is not functional (both buttons)</s> Tested
+* <s>explosion action is incorrect (according to the explosion.png)</s> Tested
+* <s>high scores not saved upon exit</s> Tested
+* <s>high scores only take 2/3 letters</s> Tested
+* <s>AI difficulty cannot be changed from Hard and is default to hard</s> Tested
+* <s>Easy AI difficulty class is missing</s> Tested
+* <s>Shoot in the same place still count</s> Tested
 * end game lag
 
 # Works as intended
